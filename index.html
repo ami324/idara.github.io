@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ایدارا | طراحی خلاقانه</title>
+  <link rel="icon" href="logo-idara.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      font-family: Vazirmatn, sans-serif;
+      background: linear-gradient(to bottom, #0f0f0f, #1c1c1c);
+      color: #fff;
+    }
+    header {
+      background-color: #ff007f;
+      padding: 2rem;
+      text-align: center;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #fff;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .product {
+      background-color: #1f1f1f;
+      border-radius: 15px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px rgba(255, 0, 127, 0.3);
+    }
+    .product h3 {
+      color: #ff66a3;
+      font-size: 1.8rem;
+    }
+    .product p {
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+    .price {
+      font-weight: bold;
+      color: #f0f;
+      margin-top: 0.5rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #111;
+      font-size: 0.95rem;
+      line-height: 2;
+      border-top: 2px solid #ff007f;
+    }
+    .contact {
+      margin-top: 1rem;
+    }
+    .contact i {
+      margin-left: 0.5rem;
+    }
+    .order-form {
+      background-color: #2a2a2a;
+      padding: 2rem;
+      border-radius: 15px;
+      margin-bottom: 3rem;
+    }
+    .order-form input,
+    .order-form select,
+    .order-form textarea,
+    .order-form button {
+      width: 100%;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-radius: 10px;
+      border: none;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    .order-form button {
+      background-color: #ff007f;
+      color: white;
+      cursor: pointer;
+    }
+    .chat-box {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      width: 280px;
+      background-color: #1f1f1f;
+      border: 1px solid #444;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(255, 0, 127, 0.3);
+      font-size: 0.9rem;
+    }
+    .chat-box-header {
+      background-color: #ff007f;
+      padding: 1rem;
+      font-weight: bold;
+      color: white;
+    }
+    .chat-box-messages {
+      padding: 1rem;
+      height: 150px;
+      overflow-y: auto;
+      background-color: #2b2b2b;
+    }
+    .chat-box-input {
+      padding: 1rem;
+      border-top: 1px solid #444;
+      background-color: #222;
+    }
+    .chat-box-input input {
+      width: calc(100% - 2rem);
+      padding: 0.5rem;
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>ایدارا</header>
+  <div class="container">
+
+    <div class="order-form">
+      <h3>ثبت سفارش</h3>
+      <p>برای ثبت سفارش، لطفاً فرم زیر را پر کنید. توجه داشته باشید که ۲۰٪ مبلغ سفارش به عنوان پیش‌پرداخت دریافت می‌شود.</p>
+      <form>
+        <input type="text" placeholder="نام و نام خانوادگی" required>
+        <input type="tel" placeholder="شماره تماس" required>
+        <input type="email" placeholder="ایمیل">
+        <select required>
+          <option value="">انتخاب نوع خدمات</option>
+          <option>لوگوی معمولی</option>
+          <option>لوگوی حرفه‌ای</option>
+          <option>لوگوی فوق حرفه‌ای</option>
+          <option>پوستر معمولی</option>
+          <option>پوستر حرفه‌ای</option>
+          <option>بنر استندی</option>
+          <option>پست اینستاگرام معمولی</option>
+          <option>پست اینستاگرام حرفه‌ای</option>
+          <option>کاور ریلز اینستاگرام</option>
+          <option>ادیت عکس</option>
+          <option>انیمیشنی کردن عکس</option>
+          <option>نورپردازی عکس</option>
+          <option>خلق اثر دلخواه</option>
+        </select>
+        <textarea rows="4" placeholder="توضیحات سفارش"></textarea>
+        <button type="submit">پرداخت ۲۰٪ و ثبت سفارش</button>
+      </form>
+    </div>
+
+    <!-- محصولات اینجا قرار دارند -->
+
+  </div>
+
+  <div class="chat-box">
+    <div class="chat-box-header">گفتگوی آنلاین</div>
+    <div class="chat-box-messages">
+      <p>سلام! چطور می‌تونم کمکتون کنم؟</p>
+    </div>
+    <div class="chat-box-input">
+      <input type="text" placeholder="پیام خود را بنویسید...">
+    </div>
+  </div>
+
+  <footer>
+    <strong>درباره ما:</strong><br>
+    من یک طراح گرافیک با بیش از پنج سال سابقه هستم. در این سایت می‌تونید نمونه‌کارهای من رو ببینید و سفارش خودتون رو با خیال راحت ثبت کنید.<br>
+    <div class="contact">
+      📱 ۰۹۹۳۴۱۴۱۳۲۷ &nbsp;&nbsp; | &nbsp;&nbsp; 💬 @am.arts.ps &nbsp;&nbsp; | &nbsp;&nbsp; ✉️ ارتباط در واتساپ، ایتا و تلفن همراه
+    </div>
+  </footer>
+</body>
+</html>
